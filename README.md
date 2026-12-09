@@ -4,6 +4,12 @@
 
 ClassGap is a native Android app built in Java. It brings class schedules, assignments, work commitments, and freelance projects into one dashboard. The Gap Time Finder shows how much time remains before your next commitment.
 
+## Dashboard Preview
+
+<p align="center">
+  <img src="docs/images/classgap-dashboard.jpeg" alt="ClassGap Home dashboard showing the available gap, priority task, today's schedule, and five navigation tabs" width="380">
+</p>
+
 ## Features
 
 - **Home** shows today’s schedule, available time, upcoming assignments, and work progress.
