@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginBottom="12dp"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_classgap_project"
+        android:clipToOutline="true"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/homeWorkHeading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/cg_action_accent_blue"
+            android:drawablePadding="5dp"
+            android:gravity="center_vertical"
+            android:minHeight="39dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="8dp"
+            android:text="Work Progress"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingTop="7dp"
+            android:paddingEnd="8dp">
+
+            <FrameLayout
+                android:id="@+id/homeProjectRing"
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:layout_marginEnd="7dp">
+
+                <ProgressBar
+                    android:id="@+id/homeProjectProgress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:max="100"
+                    android:minHeight="58dp"
+                    android:maxHeight="58dp" />
+
+                <TextView
+                    android:id="@+id/homeProjectPercentage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:textColor="@color/cg_ink"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/homeProjectDetails"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/cg_muted"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/viewProjects"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_classgap_projects_action"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="44dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="View Projects →"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/bg_classgap_tasks"
+        android:clipToOutline="true"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/homeTasksHeading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/cg_action_accent_blue"
+            android:drawablePadding="5dp"
+            android:gravity="center_vertical"
+            android:minHeight="39dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="8dp"
+            android:text="Upcoming Tasks"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="9dp"
+            android:paddingEnd="9dp">
+
+            <android.widget.CheckBox
+                android:id="@+id/taskAssignment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@drawable/bg_classgap_task_check"
+                android:buttonTint="@null"
+                android:minHeight="44dp"
+                android:paddingStart="4dp"
+                android:textColor="@color/cg_ink"
+                android:textSize="12sp" />
+
+            <android.widget.CheckBox
+                android:id="@+id/taskPresentation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@drawable/bg_classgap_task_check"
+                android:buttonTint="@null"
+                android:minHeight="44dp"
+                android:paddingStart="4dp"
+                android:textColor="@color/cg_ink"
+                android:textSize="12sp" />
+
+            <android.widget.CheckBox
+                android:id="@+id/taskClient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@drawable/bg_classgap_task_check"
+                android:buttonTint="@null"
+                android:minHeight="44dp"
+                android:paddingStart="4dp"
+                android:textColor="@color/cg_ink"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/viewTasks"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginEnd="8dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="44dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="4dp"
+            android:text="View Tasks →"
+            android:textColor="@color/cg_blue"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

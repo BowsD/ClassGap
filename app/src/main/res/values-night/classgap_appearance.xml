@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cg_background">#0A0D12</color>
+    <color name="cg_surface">#161B25</color>
+    <color name="cg_nav">#111721</color>
+    <color name="cg_border">#303A4D</color>
+    <color name="cg_ink">#F1F5FF</color>
+    <color name="cg_muted">#B1BDD5</color>
+    <color name="cg_blue">#A0BAFF</color>
+    <color name="cg_accent_blue">#8CCBFF</color>
+    <color name="cg_error">#FFC879</color>
+    <color name="cg_soft_blue">#202C49</color>
+    <color name="cg_soft_accent_blue">#1B324B</color>
+    <color name="cg_gap_start">#25487A</color>
+    <color name="cg_gap_end">#192F54</color>
+    <color name="cg_gap_edge">#567EB3</color>
+    <color name="cg_gap_ink">#EDF6FF</color>
+    <color name="cg_project_start">#131F30</color>
+    <color name="cg_project_end">#192C44</color>
+    <color name="cg_tasks_start">#142335</color>
+    <color name="cg_tasks_end">#192E44</color>
+    <color name="cg_ring">#8CCBFF</color>
+    <color name="cg_ring_track">#304C69</color>
+    <color name="cg_timeline">#485978</color>
+    <color name="cg_check_outline">#9FB3D5</color>
+    <color name="cg_action_blue">#2646AF</color>
+    <color name="cg_action_accent_blue">#245F97</color>
+    <color name="cg_panel_highlight">@color/cg_soft_blue</color>
+    <color name="cg_panel_accent">@color/cg_soft_accent_blue</color>
+    <color name="cg_stat_start">#1B2B41</color>
+    <color name="cg_stat_end">#182538</color>
+    <color name="cg_nav_end">#17253A</color>
+</resources>

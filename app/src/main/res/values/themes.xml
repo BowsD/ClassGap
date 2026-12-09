@@ -1,0 +1,30 @@
+<resources>
+    <style name="Base.Theme.ClassGap" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/cg_background</item>
+        <item name="android:fontFamily">@font/classgap_type</item>
+        <item name="fontFamily">@font/classgap_type</item>
+        <item name="android:colorAccent">@color/cg_blue</item>
+        <item name="colorPrimary">@color/cg_blue</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/cg_soft_blue</item>
+        <item name="colorOnPrimaryContainer">@color/cg_ink</item>
+        <item name="colorSecondary">@color/cg_accent_blue</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/cg_soft_accent_blue</item>
+        <item name="colorOnSecondaryContainer">@color/cg_ink</item>
+        <item name="colorTertiary">@color/cg_accent_blue</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">@color/cg_soft_accent_blue</item>
+        <item name="colorOnTertiaryContainer">@color/cg_ink</item>
+        <item name="colorError">@color/cg_error</item>
+        <item name="colorOnError">#FFFFFF</item>
+        <item name="colorErrorContainer">#FFF2D7</item>
+        <item name="colorOnErrorContainer">@color/cg_ink</item>
+        <item name="colorSurface">@color/cg_surface</item>
+        <item name="colorOnSurface">@color/cg_ink</item>
+        <item name="colorOnSurfaceVariant">@color/cg_muted</item>
+        <item name="colorSurfaceContainerHigh">@color/cg_surface</item>
+        <item name="colorOutline">@color/cg_check_outline</item>
+    </style>
+    <style name="Theme.ClassGap" parent="Base.Theme.ClassGap" />
+</resources>

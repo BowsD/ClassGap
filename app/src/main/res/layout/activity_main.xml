@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cg_background"
+    android:orientation="vertical">
+
+    <View
+        android:id="@+id/topSystemInset"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#0A225E"
+        android:importantForAccessibility="no" />
+
+    <FrameLayout
+        android:id="@+id/screenContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/screenTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:textColor="@color/cg_ink"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <include layout="@layout/home_dashboard" />
+
+    </FrameLayout>
+
+    <RadioGroup
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_classgap_navigation"
+        android:elevation="5dp"
+        android:orientation="horizontal" />
+
+</LinearLayout>

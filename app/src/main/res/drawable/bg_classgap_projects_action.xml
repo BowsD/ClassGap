@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="6dp"
+    android:insetBottom="6dp">
+    <shape>
+        <gradient android:angle="0" android:startColor="#113660" android:endColor="@color/cg_action_accent_blue" />
+        <corners android:radius="14dp" />
+    </shape>
+</inset>
